@@ -9,3 +9,4 @@ The [Synthetic-Dataset-SOP.docx](https://github.com/user-attachments/files/21775
 
 Definitions and rules for each column are available in the [Synthetic Data Columns.xlsx](https://github.com/user-attachments/files/21775844/Synthetic.Data.Columns.xlsx).  Columns classified as testing (testing_variable = Y) must be included when using the synthetic data to test the integrity of the flow of data.
 
+To contribute, including new code and bug-fixes, please follow the [fork-and-pull-request model](https://docs.github.com/en/get-started/quickstart/contributing-to-projects);
