@@ -7,6 +7,6 @@ DGHT Synthetic Data uses R to generate PEPFAR focused realistic, fake patient-le
 
 The [Synthetic-Dataset-SOP.docx](https://github.com/user-attachments/files/21775435/Synthetic-Dataset-SOP.docx) describes the steps taken to generate the synthetic data set.
 
-Definitions and rules for each column are available in the [Synthetic Data Columns.xlsx](https://github.com/user-attachments/files/21775844/Synthetic.Data.Columns.xlsx).  
+Definitions and rules for each column are available in the [Synthetic Data Columns.xlsx](https://github.com/user-attachments/files/21780039/Synthetic.Data.Columns.xlsx).
 
 To contribute, including new code and bug-fixes, please follow the [fork-and-pull-request model](https://docs.github.com/en/get-started/quickstart/contributing-to-projects);
